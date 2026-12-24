@@ -1,0 +1,29 @@
+{
+	"name": "sonosphere",
+	"version": "1.0.0",
+	"description": "Sonosphere scrobbling and playlist sync for Pipe Bomb",
+	"pipebombEntry": "dist/main.js",
+	"scripts": {
+		"build": "rimraf dist && tsc",
+		"dev": "nodemon -w src -e ts -x \"npm run build || exit 1\""
+	},
+	"type": "module",
+	"devDependencies": {
+		"@types/better-sqlite3": "^7.6.13",
+		"@types/node": "^25.5.2",
+		"nodemon": "^3.1.14",
+		"rimraf": "^6.1.3",
+		"typescript": "^6.0.2"
+	},
+	"dependencies": {
+		"@pipe-bomb/plugin-sdk": "^0.7.0",
+		"axios": "^1.20.0",
+		"better-sqlite3": "^12.11.1",
+		"musicbrainz": "github:pipe-bomb/musicbrainz-plugin",
+		"sharp": "^0.35.5",
+		"sublimate": "github:pipe-bomb/sublimate-plugin"
+	},
+	"volta": {
+		"node": "24.15.0"
+	}
+}

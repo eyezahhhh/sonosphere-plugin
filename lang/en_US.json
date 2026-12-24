@@ -1,0 +1,11 @@
+{
+	"plugin.sonosphere.name": "Sonosphere",
+	"task.plugin.sonosphere.upload-listens.name": "Upload scrobbles",
+	"task.plugin.sonosphere.upload-listens.subtask.all.name": "Upload all scrobbles",
+	"task.plugin.sonosphere.upload-listens.subtask.new.name": "Upload new scrobbles",
+	"task.plugin.sonosphere.create-playlists.name": "Create playlists",
+	"task.plugin.sonosphere.create-playlists.subtask.loved-tracks.name": "Created loved tracks playlists",
+	"task.plugin.sonosphere.create-playlists.subtask.recommendations.name": "Created recommendations playlists",
+	"plugin.sonosphere.user-config.sonosphere.name": "Authentication",
+	"task.plugin.sonosphere.remove-unused-playlists.name": "Remove unused playlists"
+}
